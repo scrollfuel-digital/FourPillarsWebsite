@@ -33,7 +33,7 @@ export default function FaqView() {
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 select-none">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 ">
       
       {/* 1. Header Block */}
       <div className="text-center mb-16">

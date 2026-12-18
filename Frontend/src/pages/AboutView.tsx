@@ -154,7 +154,7 @@ export default function AboutView() {
 
   return (
     <div
-      className={`about-page min-h-screen select-none transition-colors duration-500 ${
+      className={`about-page min-h-screen transition-colors duration-500 ${
         lightMode ? "bg-white" : "bg-[#080c14]"
       }`}
     >
@@ -541,7 +541,7 @@ export default function AboutView() {
                     {/* Number watermark */}
 
                     <div
-                      className={`absolute bottom-4 right-5 text-6xl font-black font-mono leading-none select-none pointer-events-none transition-colors duration-300 ${
+                      className={`absolute bottom-4 right-5 text-6xl font-black font-mono leading-none  pointer-events-none transition-colors duration-300 ${
                         isHovered ? "text-white/10" : "text-blue-500/10"
                       }`}
                     >

@@ -102,7 +102,7 @@ export default function ProjectCard({
                 scale: imgScale,
               }}
               transition={{ type: 'spring', stiffness: 180, damping: 20 }}
-              className="w-[108%] h-[108%] -left-[4%] -top-[4%] relative object-cover select-none pointer-events-none"
+              className="w-[108%] h-[108%] -left-[4%] -top-[4%] relative object-cover  pointer-events-none"
             />
           </div>
           
@@ -121,14 +121,14 @@ export default function ProjectCard({
           />
 
           {/* Status Badge */}
-          <span className="absolute top-4 left-4 text-[9px] font-bold font-mono uppercase bg-slate-950/90 text-blue-400 border border-slate-800 px-2 py-0.5 rounded shadow z-10 select-none">
+          <span className="absolute top-4 left-4 text-[9px] font-bold font-mono uppercase bg-slate-950/90 text-blue-400 border border-slate-800 px-2 py-0.5 rounded shadow z-10 ">
             {proj.type.toUpperCase()}
           </span>
 
           {/* Price overlay bottom right */}
           <div 
             style={{ transform: 'translateZ(20px)' }}
-            className="absolute bottom-3 right-3 font-mono text-[11px] font-bold bg-[#003B72] text-white px-2.5 py-1 rounded-lg border border-blue-500/20 shadow-md z-10 select-none"
+            className="absolute bottom-3 right-3 font-mono text-[11px] font-bold bg-[#003B72] text-white px-2.5 py-1 rounded-lg border border-blue-500/20 shadow-md z-10 "
           >
             {proj.priceRange}
           </div>
